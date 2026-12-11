@@ -20,10 +20,10 @@ authors:
     affiliation: "5, 6"
   - name: Nichole Barry
     orcid: 0000-0003-2064-6979
-    affiliation: "7, 8"
+    affiliation: 7
   - name: Daniela Breitman
     orcid: 0000-0002-2349-3341
-    affiliation: "9, 10"
+    affiliation: "8, 9"
 affiliations:
   - name: Kavli Institute for the Physics and Mathematics of the Universe (WPI), UTIAS, The University of Tokyo, Japan
     index: 1
@@ -39,12 +39,10 @@ affiliations:
     index: 6
   - name: School of Physics, The University of New South Wales, Sydney, Australia
     index: 7
-  - name: ARC Centre of Excellence for All Sky Astrophysics in 3 Dimensions (ASTRO 3D), Australia
-    index: 8
   - name: Research Center for the Early Universe, The University of Tokyo, Japan
-    index: 9
+    index: 8
   - name: Department of Physics, The University of Tokyo, Japan
-    index: 10
+    index: 9
 date: 15 June 2026
 bibliography: paper.bib
 ---
@@ -57,7 +55,7 @@ bibliography: paper.bib
 
 Observations of the 21-cm signal from neutral hydrogen provide a unique window into the thermal and ionization state of the intergalactic medium (IGM) in the early Universe [@MMR1997], shedding light on the earliest luminous sources. The signal spans the Epoch of Reionization (EoR), Cosmic Dawn (CD), and the Dark Ages (DA), roughly corresponding to the first billion years after the Big Bang (redshifts $z \gtrsim 6$ or radio frequencies ${\nu \lesssim 200}$ MHz).
 
-For more than a decade, various attempts to detect the signal through radio interferometry have targeted its power spectrum $\Delta^2(k)$ as a function of wavenumber $k$ and redshift $z$. Instruments such as GMRT [@Paciga2013; @Pal2021], PAPER [@Parsons2014; @Kolopanis2019], OVRO-LWA [@Eastwood2019; @Garsden2021], MWA [@Dillon2014; @Beardsley2016; @Trott2020; @Nunhokee2025], LOFAR [@Patil2017; @Mertens2020; @Mertens2025], AARTFAAC [@Gehlot2020], HERA [@HERA2022; @HERA2023; @HERA2026] and NenuFAR [@Munshi2024; @Munshi2025] have published increasingly sensitive upper limits, improving our understanding of early galaxies and constraining exotic cosmological models. In light of this growing body of results, the community would benefit from a common resource for retrieving and comparing limits across experiments.
+For more than a decade, various attempts to detect the signal through radio interferometry have targeted its power spectrum $\Delta^2(k)$ as a function of wavenumber $k$ and redshift $z$. Instruments such as GMRT [@Paciga2013; @Pal2021], PAPER [@Parsons2014; @Kolopanis2019], OVRO-LWA [@Eastwood2019; @Garsden2021], MWA [@Dillon2014; @Dillon2015; @Beardsley2016; @Ewall-Wice2016; @Barry2019; @Li2019; @Trott2020; @Rahimi2021; @Yoshiura2021; @Wilensky2023; @Nunhokee2025; @Trott2025], LOFAR [@Patil2017; @Gehlot2019; @Mertens2020; @Acharya2024; @Mertens2025], AARTFAAC [@Gehlot2020], HERA [@HERA2022; @HERA2023; @HERA2026] and NenuFAR [@Munshi2024; @Munshi2025] have published increasingly sensitive upper limits, improving our understanding of early galaxies and constraining exotic cosmological models. In light of this growing body of results, the community would benefit from a common resource for retrieving and comparing limits across experiments.
 
 `ps21cm-limits` aims to address this need. It is designed for a wide range of uses, from quick cross-experiment comparisons through the GUI (particularly for researchers who may not be familiar with the literature) to proposal-ready plots through the CLI, and inclusion in astrophysical inference pipelines through the programmatic interface.
 
@@ -69,7 +67,7 @@ The predecessor of this package, `eor_limits`, provided a utility for plotting p
 
 # Software design
 
-The package currently bundles upper limits from 25+ publications across eight telescopes, alongside several theoretical model predictions [@Mesinger2016; @Munoz2018; @Munoz2022; @PaganoLiu2020] and SKA-Low sensitivity forecasts [@Breitman2026]. Each YAML file includes the telescope name  (or simulator in case of theoretical model prediction), first author of the paper, publication year, DOI, and the power spectrum data itself:
+The package currently bundles upper limits from 25+ publications across eight telescopes (listed in the Statement of need), alongside several theoretical model predictions [@Mesinger2016; @Munoz2018; @Munoz2022; @PaganoLiu2020] and SKA-Low sensitivity forecasts [@Breitman2026]. Each YAML file includes the telescope name  (or simulator in case of theoretical model prediction), first author of the paper, publication year, DOI, and the power spectrum data itself:
 
 ```yaml
 telescope: GMRT
