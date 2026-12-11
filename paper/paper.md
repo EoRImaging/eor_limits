@@ -194,8 +194,8 @@ researchers have contributed new limits and theory models, adding their own
 published results. In some cases, the authors have provided data for $k$-bins
 that were not quoted in the original publications. The package has been used to
 produce plots for proposals, presentations and papers, including the HERA Phase
-2 paper [@HERA2026] where it was used to compare for comparison against previous
-results. Because `eor_limits` never had a DOI, it could not be cited formally;
+2 paper [@HERA2026] where it was used to compare against previous results.
+Because `eor_limits` never had a DOI, it could not be cited formally;
 this paper and the package's versioned releases make that possible. With the
 package now also available on PyPI and Read the Docs, we encourage the community
 to contribute their results to the compendium, and to use it in their own
